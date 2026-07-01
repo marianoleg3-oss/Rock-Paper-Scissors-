@@ -1,0 +1,49 @@
+body{
+    background-color: beige;
+    text-align: center;
+}
+#title{
+    font-size: 4rem;
+    text-align: center;
+    font-weight: bold;
+    color: hsl(32, 22%, 34%);
+}
+#game{
+ display: flex;
+  justify-content: center;
+  gap: 50px;
+
+}
+#game > div{
+   background-color: aqua;
+   width: 150px;
+   height: 150px;
+   border-radius: 70px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   font-size: 4rem;
+   cursor: pointer;
+}
+#game #Rock{
+    background-color: gray;
+}
+#game #Paper{
+    background-color: hsl(0, 0%, 89%);
+}
+#game #Scissors{
+    background-color: hsla(0, 55%, 57%, 0.747);
+}
+#display{
+    font-size: 4rem;
+    font-weight: bold;
+    color: hsl(0, 0%, 71%);
+}
+#playerdisplay{
+    font-size: 4rem;
+    font-weight: bold;
+}
+#calculatoruldisplay{
+    font-size: 4rem;
+    font-weight: bold;
+}
